@@ -1,5 +1,7 @@
 ## NOVA AI
 
+A personal AI assistant with a Streamlit chat interface and persistent user-approved memories.
+
 Run the command-line assistant:
 
 ```powershell
