@@ -1,4 +1,4 @@
-"""Streamlit interface for NOVA."""
+"""Streamlit interface for NOVA AI."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import streamlit as st
 
 from assistant_service import NovaAssistant
 
-st.set_page_config(page_title="NOVA", page_icon="N", layout="wide")
+st.set_page_config(page_title="NOVA AI", page_icon="N", layout="wide")
 
 
 def initialise() -> None:
@@ -27,7 +27,7 @@ initialise()
 assistant: NovaAssistant = st.session_state.assistant
 
 with st.sidebar:
-    st.header("NOVA")
+    st.header("NOVA AI")
     st.button(
         "New chat", icon=":material/add:", use_container_width=True, on_click=new_chat
     )
@@ -61,14 +61,14 @@ with st.sidebar:
     else:
         st.caption("No saved memories yet.")
 
-st.title("NOVA")
+st.title("NOVA AI")
 st.caption("Your personal AI assistant")
 
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.markdown(message["content"])
 
-if prompt := st.chat_input("Message NOVA"):
+if prompt := st.chat_input("Message NOVA AI"):
     st.session_state.messages.append({"role": "user", "content": prompt})
     with st.chat_message("user"):
         st.markdown(prompt)

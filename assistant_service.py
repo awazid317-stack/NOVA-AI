@@ -1,4 +1,4 @@
-"""Application service shared by NOVA's command-line and web interfaces."""
+"""Application service shared by NOVA AI's command-line and web interfaces."""
 
 from __future__ import annotations
 

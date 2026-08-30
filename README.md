@@ -1,4 +1,4 @@
-## NOVA
+## NOVA AI
 
 Run the command-line assistant:
 

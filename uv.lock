@@ -615,7 +615,7 @@ wheels = [
 ]
 
 [[package]]
-name = "nova"
+name = "nova-ai"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

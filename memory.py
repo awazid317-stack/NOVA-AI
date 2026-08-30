@@ -1,4 +1,4 @@
-"""Small, local, persistent memory store for NOVA.
+"""Small, local, persistent memory store for NOVA AI.
 
 Only explicit ``remember ...`` requests are saved.  This keeps the feature
 predictable and prevents accidentally retaining sensitive details mentioned in
